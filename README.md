@@ -1,7 +1,7 @@
 # SDAL-Lab-Programs
 Lab work for the III Semester course 1BAIL307A at BMS Institute of Technology and Management: eight programs, five case studies, an interactive web app and the lab report.
 
-Author: Shashank P
+Author: Sanjana G
 
 Report: SDAV_REPORT_SHASHANK.pdf
 Web app: open index.html in a browser
