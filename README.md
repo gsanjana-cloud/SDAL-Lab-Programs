@@ -3,7 +3,7 @@ Lab work for the III Semester course 1BAIL307A at BMS Institute of Technology an
 
 Author: Sanjana G
 
-Report: SDAV_REPORT_SHASHANK.pdf
+Report: 
 Web app: open index.html in a browser
 Notebooks: notebooks/ for the programs, case_studies/ for the case studies
 Lab programs
@@ -64,18 +64,3 @@ The formulas are checked with Node's built-in test runner (Node 18+):
 node --test tests/*.test.js
 The tests compare the discrete statistics with sums over the PMF, the Normal and Exponential functions with known values, and the simulated batch means with the Central Limit Theorem.
 
-Project structure
-
-SDAV_REPORT_Sanjana.pdf  lab report
-notebooks/                lab program notebooks
-case_studies/             case study notebooks and their data
-index.html                web app: page shell and home page
-css/style.css             styles
-js/distributions.js       Binomial, Poisson and Geometric maths
-js/dist-page.js           builds a discrete page: inputs, cards, chart, table
-js/pages.js               settings for the three discrete pages
-js/continuous.js          Normal, Exponential and Central Limit Theorem maths
-js/cont-page.js           builds a continuous page: inputs, cards, density chart
-js/cont-pages.js          settings for the three continuous pages
-js/app.js                 navigation between pages
-tests/                    tests for the maths
